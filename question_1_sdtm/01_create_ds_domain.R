@@ -117,3 +117,5 @@ ds <- ds %>%
   ) %>%
   dplyr::select("STUDYID", "DOMAIN", "USUBJID", "DSSEQ", "DSTERM", "DSDECOD", "DSCAT",
                 "VISITNUM", "VISIT", "DSDTC", "DSSTDTC", "DSSTDY")
+
+saveRDS(ds, file = "DS_Disposition.rds")
