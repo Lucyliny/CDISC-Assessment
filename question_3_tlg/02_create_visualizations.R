@@ -22,7 +22,7 @@ ggplot(adae, aes(x = ACTARM)) +
 # 1. Get total number of unique subjects from ADAE
 total_subjects <-n_distinct(adae$USUBJID)
 
-#  Process ADAE data to find the Top 10 most frequent AEs and calculate 95% CI
+# 2. Process ADAE data to find the Top 10 most frequent AEs and calculate 95% CI
 ae_summary <- adae %>%
   group_by(AETERM) %>%
   # Count unique subjects experiencing each AE (Incidence Rate)

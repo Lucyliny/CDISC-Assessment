@@ -1,0 +1,23 @@
+[project]
+name = "question-4-python"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Lingyun Wang", email = "lucywly0914@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "langchain>=1.7.0",
+    "langchain-openai>=1.8.10",
+    "openai>=3.72.0",
+    "pandas>=3.1.2",
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+question-4-python = "question_4_python:main"
+
+[build-system]
+requires = ["uv_build>=0.13.17,<0.14.0"]
+build-backend = "uv_build"

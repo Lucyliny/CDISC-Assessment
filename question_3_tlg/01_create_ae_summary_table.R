@@ -12,6 +12,7 @@ adae <- adae %>%
     TRTEMFL == "Y"
   )
 
+# ae summary table
 tbl <- adae %>%
   tbl_hierarchical(
     variables = c(AESOC, AETERM),
@@ -23,7 +24,7 @@ tbl <- adae %>%
   )
 
 
-# Sort the table by descending frequency
+# Sort the ae table by descending frequency
 sorted_tbl <- tbl %>% 
   sort_hierarchical(sort = everything() ~ "descending")
 
