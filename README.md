@@ -4,7 +4,7 @@ This is the repository for the Pharmaverse Expertise and Python Coding assessmen
 
 This repo contains 4 main folders, each folder contains the solutions for each question.
 
-Below are the name of the 4 main folders and within each folder: item and its descriptions are listed.
+Below are the name of the 4 main folders and within each folder, the required item and its descriptions are listed.
 
 # Question 1: question_1_sdtm
   - 01_create_ds_domain.R: SDTM creation script
