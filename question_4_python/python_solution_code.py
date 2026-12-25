@@ -6,7 +6,7 @@ from langchain_core.prompts import ChatPromptTemplate
 import pandas as pd
 import json
 
-# Loads the key from the .env file
+# Loads the open api key from the .env file, note that the .env file is not shared in this repo for privacy
 load_dotenv()  
 
 # pick llm to use
